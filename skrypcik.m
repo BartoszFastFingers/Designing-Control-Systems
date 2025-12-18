@@ -1,11 +1,11 @@
 %% Parametry obiektu (oś Y)
-Ky = 0.172034;
-Ty = 0.129360;
+Ky = 0.320490;
+Ty = 0.0412;
 Ts = 0.01;
 
 %% Zadane parametry regulatora
 omega0 = [1, 5, 50];      % częstotliwości własne
-xi = [0.5, 1, 1.5];       % współczynniki tłumienia
+xi = [0.5, 1, 5];       % współczynniki tłumienia
 
 %% Przygotowanie siatki wszystkich kombinacji
 [Omega, Xi] = meshgrid(omega0, xi);
@@ -32,3 +32,5 @@ T = table(Omega_flat, Xi_flat, kP, TD, F1_Tf, ...
 
 %% Wyświetlenie tabeli
 disp(T)
+
+%% DO SIMULINKA WARTOSCI w konsoli => i = {1,...,9}
